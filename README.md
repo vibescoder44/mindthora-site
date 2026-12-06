@@ -1,2 +1,3 @@
-# mindthora-site
-Landing page for mindthora.com
+# mindthora.com
+
+Landing page for Mindthora, hosted on GitHub Pages.
