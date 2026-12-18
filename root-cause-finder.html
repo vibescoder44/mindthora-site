@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mindthora | Root Cause Finder</title>
+<meta name="description" content="Explore a problem with a fishbone diagram and the Five Whys. Turn possible causes into a practical test. Free to try in your browser.">
+<meta name="theme-color" content="#081416">
+<link rel="canonical" href="https://mindthora.com/root-cause-finder.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mindthora.com/root-cause-finder.html">
+<meta property="og:title" content="Mindthora | Root Cause Finder">
+<meta property="og:description" content="Explore a problem with a fishbone diagram and the Five Whys. Turn possible causes into a practical test. Free to try in your browser.">
+<meta property="og:image" content="https://mindthora.com/finder.jpg?v=think1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=d5ccb924ee">
+<script defer src="site.js?v=7119b7f19b"></script></head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="add" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l1-5L17 3a1.4 1.4 0 0 1 2 0l2 2a1.4 1.4 0 0 1 0 2L9 19Z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-9H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+<symbol id="secure" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="./" aria-label="Mindthora home"><img src="logo-light.svg" alt="Mindthora"></a>
+<nav id="nav" aria-label="Main"><a href="#about">How it works</a><a href="#examples">Examples</a><a class="ghost" href="mailto:hello@mindthora.com?subject=Mindthora%20feedback">Give feedback <svg class="ic ext"><use href="#arrow"/></svg></a></nav>
+<button id="leave" hidden class="ghost">Back to finder</button>
+</div></header>
+<main id="main">
+<div id="home">
+<section class="hero">
+<div class="wrap heroInner">
+<div class="intro">
+<div class="eyebrow"><i></i>Root Cause Finder <span class="beta">Early preview</span></div>
+<h1>Get to the<br><em>root of it.</em></h1>
+<p class="lead">Map possible causes with a fishbone diagram. Use the Five Whys to dig deeper and decide what to test next.</p>
+<form id="start" autocomplete="off">
+<label for="problem">What keeps going wrong?</label>
+<div class="entry"><input required id="problem" maxlength="180" placeholder="Projects keep running late" type="text"><button class="primary">Explore causes <svg class="ic"><use href="#arrow"/></svg></button></div>
+</form>
+<div class="remarks"><button class="link" id="sample">Try an example <svg class="ic"><use href="#arrow"/></svg></button><span><svg class="ic"><use href="#secure"/></svg> No account needed</span></div>
+<button id="resume" class="ghost" hidden>Resume your analysis <svg class="ic"><use href="#arrow"/></svg></button>
+</div>
+<div class="art"><img fetchpriority="high" src="roots.webp?v=71b4fd2138" alt="A seedling above a branching network of glowing roots"></div>
+</div></section>
+<section class="wrap guide" id="about">
+<div class="kicker">How it works</div>
+<h2>One problem can have many causes.</h2>
+<div class="steps">
+<article><svg viewBox="0 0 140 62" aria-hidden="true"><path d="M4 31H132m-9-7 9 7-9 7M42 31 24 7m18 24L24 55m50-24L56 7m18 24L56 55m50-24L88 7m18 24L88 55"/><circle cx="74" cy="31" r="5"/><circle cx="56" cy="7" r="4"/></svg>
+<h3>Map the possibilities</h3><p>Put your problem at the head of the fishbone. Give each branch a theme and add the things that might be contributing.</p></article>
+<article><svg viewBox="0 0 140 62" aria-hidden="true"><path d="M10 10H38V21H66V32H94V43H122V54"/><circle cx="10" cy="10" r="4"/><circle cx="38" cy="21" r="4"/><circle cx="66" cy="32" r="4"/><circle cx="94" cy="43" r="4"/><circle cx="122" cy="54" r="6"/></svg><h3>Follow one thread</h3><p>Pick a cause and ask why it happens. Let each answer lead to the next question. Stop when you run out of evidence.</p></article>
+<article><svg viewBox="0 0 140 62" aria-hidden="true"><path d="M5 31H44l26-20h37M44 31l26 20h37"/><circle cx="44" cy="31" r="4"/><circle cx="111" cy="51" r="4"/><circle class="ring" cx="119" cy="13" r="12"/><path d="m113 13 4 4 8-8"/></svg><h3>Test your explanation</h3><p>Write down what supports your idea, what might rule it out and one small change you can try. Save the plan to revisit it.</p></article>
+</div></section>
+<section class="examples" id="examples"><div class="wrap">
+<div><div class="kicker">Worked examples</div><h2>See where <br>“why” leads.</h2><p>Open a sample analysis and make it your own.</p></div>
+<div class="cases">
+<button data-example="0"><svg class="ic"><use href="#clock"/></svg><span>Our projects keep running late</span><svg class="ic"><use href="#arrow"/></svg></button>
+<button data-example="1"><svg class="ic"><use href="#cart"/></svg><span>Shoppers leave at checkout</span><svg class="ic"><use href="#arrow"/></svg></button>
+<button data-example="2"><svg class="ic"><use href="#calendar"/></svg><span>I keep missing my morning walk</span><svg class="ic"><use href="#arrow"/></svg></button>
+</div></div></section>
+<section class="wrap feedback" id="updates"><div><div class="kicker">The Power to Think™</div><h2>What would you explore?</h2><p>Root Cause Finder is an early Mindthora experiment. Tell us what would make it useful to you.</p></div>
+<a href="mailto:hello@mindthora.com?subject=Mindthora%20feedback" class="ghost">hello@mindthora.com <svg class="ic ext"><use href="#arrow"/></svg></a></section>
+</div>
+<section class="wrap workspace" id="work" hidden>
+<div class="workhead">
+<div><div class="kicker" id="kind">Your problem</div><h1 tabindex="-1" id="issue"></h1></div>
+<div class="row"><button class="ghost" id="editIssue">Edit problem</button><button class="ghost" id="reset">Start over</button></div>
+</div>
+<nav class="tabs" aria-label="Analysis steps">
+<button data-tab="0"><b>1</b>Fishbone</button><button data-tab="1"><b>2</b>Five Whys</button><button data-tab="2"><b>3</b>Action plan</button>
+</nav>
+<div id="step"></div>
+<div id="disclaimer"><svg class="ic"><use href="#secure"/></svg><span id="saveStatus">This draft stays in this browser tab. Download a copy before closing it.</span></div>
+</section>
+</main>
+<footer><div class="wrap bar"><a class="logo" aria-label="Mindthora home" href="./"><img src="logo-light.svg" alt="Mindthora"></a><span>© 2026 Mindthora &nbsp; · &nbsp; The Power to Think™</span><a href="privacy.html">Privacy</a></div></footer>
+<dialog id="editor" aria-labelledby="editorTitle"><form id="editForm" autocomplete="off">
+<h2 id="editorTitle"></h2><p id="hint"></p>
+<label for="answer" id="answerLabel">Your answer</label><input type="text" id="answer" maxlength="180">
+<div class="row"><button id="delete" class="warn" type="button" hidden>Delete</button><button type="button" class="ghost" id="cancel">Cancel</button><button class="primary" id="save">Save</button></div>
+</form></dialog>
+</body></html>

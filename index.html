@@ -1,41 +1,67 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mindthora | The Power to Think™</title>
-<meta name="description" content="An AI troubleshooting partner in development for maintenance and manufacturing technicians. Try a sample shift handoff.">
-<meta name="theme-color" content="#081414">
+<meta name="description" content="Mindthora is building software to help people think through tough questions. Try our first experiment, Root Cause Finder.">
+<meta name="theme-color" content="#031114">
 <link rel="canonical" href="https://mindthora.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://mindthora.com/">
-<meta property="og:title" content="Mindthora | The Power to Think™"><meta property="og:description" content="An AI troubleshooting partner in development for maintenance and manufacturing technicians. Try a sample shift handoff.">
-<meta property="og:image" content="https://mindthora.com/og.jpg">
+<meta property="og:title" content="Mindthora | The Power to Think™">
+<meta property="og:description" content="Mindthora is building software to help people think through tough questions. Try our first experiment, Root Cause Finder.">
+<meta property="og:image" content="https://mindthora.com/og.jpg?v=think1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261217"><link rel="stylesheet" href="style.css?v=20261217">
-<script defer src="site.js"></script></head>
-<body class="mind"><a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="logo" href="index.html" aria-label="Mindthora home"><img src="logo-light.svg" alt="Mindthora"></a>
-<button type="button" class="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><i></i><i></i></button>
-<nav class="nav" id="navigation" aria-label="Main"><a href="#about">How it works</a><a href="#case">Sample case</a><a href="#updates" class="button">Get updates<svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-45 12 12)" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav></div></header>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=d5ccb924ee">
+<link rel="stylesheet" href="company.css?v=533611450a">
+<script defer src="waves.js?v=37fd93738f"></script>
+</head>
+<body class="company">
+<svg class="defs" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol></svg>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="./" aria-label="Mindthora home"><img src="logo-light.svg" alt="Mindthora"></a>
+<nav aria-label="Main"><a href="#experiment">Our first experiment</a><a class="ghost" href="mailto:hello@mindthora.com?subject=Hello%20Mindthora">Get in touch <svg class="ic ext"><use href="#arrow"/></svg></a></nav>
+</div></header>
 <main id="main">
-<section class="factory"><div class="wrap"><div class="factory-text">
-<p class="eyebrow"><i></i> In development</p>
-<h1>The Power<br>to <em>Think<sup>™</sup></em></h1>
-<p class="lede">An AI troubleshooting partner for maintenance technicians. Work through a fault one check at a time and leave the next shift a clear record.</p>
-<div class="actions"><a href="#case" class="button">Try a sample case<svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(90 12 12)" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="#about" class="inline">How it works<svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-</div></div></section>
-<section class="wrap section process" id="about"><p class="eyebrow">On the shop floor</p><h2>From first symptom to shift change.</h2>
-<ol><li><b>01</b><h3>Describe the fault.</h3><p>Start with a machine and a symptom. Type a note, speak it aloud or add a photo of a fault screen.</p></li>
-<li><b>02</b><h3>Choose a check.</h3><p>Review site safety procedures first. See what the team has tried before. Choose a coaching question or a direct prompt.</p></li>
-<li><b>03</b><h3>Leave a record.</h3><p>Review a draft of the shift handoff. When the job is done, save the confirmed fix so the crew can find it next time.</p></li></ol></section>
-<section class="lab section" id="case"><div class="wrap split"><div><p class="eyebrow">Interactive example</p>
-<h2>Pick up the last shift’s case.</h2><p class="lede">The packing line dashboard has stopped updating. The shift log still shows finished batches. What’s missing?</p>
-<p>Switch modes to compare the prompts, then reveal the finding and read the handoff.</p>
-<p class="small">This example uses preset responses and fictional shift records.</p></div>
-<div class="panel"><div class="between paneltop"><span>CASE &nbsp; 042</span><b id="state">Open</b></div>
-<h3>Stale production count</h3>
-<p class="caution">Review records only. Follow site procedures for any equipment work.</p>
-<div class="toggle" role="group" aria-label="Guidance mode"><button aria-pressed="true" data-mode="coach">Coach</button><button aria-pressed="false" data-mode="direct">Direct</button></div>
-<div class="response" aria-live="polite"><b id="promptLabel">Coaching question</b><p id="reply">Which two timestamps could tell you whether the delay is in the dashboard or the shift log?</p></div>
-<button class="button" id="reveal">View finding <svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(0 12 12)" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div></section>
-<section class="section center wrap" id="updates"><p class="eyebrow">Early access</p><h2>Work in maintenance?</h2><p>Tell us what gets lost between shifts, or ask for a launch update.</p>
-<div class="actions"><a href="mailto:hello@mindthora.com?subject=Mindthora%20updates&amp;body=Please%20let%20me%20know%20when%20Mindthora%20is%20ready%20to%20try." class="button">Request updates by email<svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path transform="rotate(-45 12 12)" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="mailto:hello@mindthora.com">hello@mindthora.com</a></div></section></main>
-<footer class="bottom"><div class="wrap"><a class="logo" href="index.html" aria-label="Mindthora home"><img src="logo-light.svg" alt="Mindthora"></a><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="mailto:hello@mindthora.com">hello@mindthora.com</a></nav><small>© 2026 Mindthora · Mindthora™ and The Power to Think™ are trademarks of Mindthora.</small></div></footer></body></html>
+<section class="vision">
+<canvas id="waves" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="eyebrow"><i></i>Software in development</div>
+<h1>The Power <span>to <em>Think</em><sup>™</sup></span></h1>
+<p>We’re building tools to help people think through tough questions and decide what to do next.</p>
+<a class="primary" href="root-cause-finder.html">Try Root Cause Finder <svg class="ic"><use href="#arrow"/></svg></a>
+</div>
+</section>
+<section id="experiment" class="wrap experiment">
+<div>
+<div class="kicker">Our first experiment</div>
+<h2>Root Cause Finder</h2>
+<p>Why does the same problem keep coming back? Map possible causes on a fishbone diagram, then follow one with the Five Whys. Leave with a theory you can test.</p>
+<a class="link" href="root-cause-finder.html">Explore a problem <svg class="ic"><use href="#arrow"/></svg></a>
+</div>
+<figure>
+<svg viewBox="0 0 570 240" role="img" aria-label="A sample fishbone diagram showing six possible reasons a project might be late">
+<g stroke="#539688" stroke-linecap="round" fill="none" stroke-width="2">
+<path d="M13 120H425l-10-8m10 8-10 8M100 120 57 52m43 68L57 188m183-68-43-68m43 68-43 68m183-68-43-68m43 68-43 68"/>
+</g>
+<g fill="#70eacc"><circle cx="100" cy="120" r="4"/><circle cx="240" cy="120" r="4"/><circle cx="380" cy="120" r="4"/></g>
+<g fill="#102c2e" stroke="#375453">
+<rect x="2" y="16" width="115" height="43" rx="8"/><rect x="141" y="16" width="115" height="43" rx="8"/><rect x="280" y="16" width="115" height="43" rx="8"/>
+<rect x="2" y="181" width="115" height="43" rx="8"/><rect x="141" y="181" width="115" height="43" rx="8"/><rect x="280" y="181" width="115" height="43" rx="8"/>
+</g>
+<rect x="425" y="85" width="142" height="70" rx="8" fill="#6de7c8"/>
+<g fill="#e6f4ed" font-size="17" font-weight="540" text-anchor="middle">
+<text x="59" y="43">People</text><text x="198" y="43">Process</text><text x="337" y="43">Tools</text>
+<text x="59" y="208">Information</text><text x="198" y="208">Timing</text><text x="337" y="208">Environment</text>
+<text fill="#052320" x="496" y="115" font-size="18" font-weight="720">Projects<tspan x="496" dy="23">run late</tspan></text></g>
+</svg></figure>
+</section>
+<section class="invite"><div class="wrap feedback">
+<div><h2>What’s on your mind?</h2><p>Tell us about a problem you’d like a little help thinking through.</p></div>
+<a href="mailto:hello@mindthora.com?subject=An%20idea%20for%20Mindthora" class="ghost">hello@mindthora.com <svg class="ic ext"><use href="#arrow"/></svg></a>
+</div></section>
+</main>
+<footer><div class="wrap bar"><a class="logo" aria-label="Mindthora home" href="./"><img src="logo-light.svg" alt="Mindthora"></a><span>© 2026 Mindthora &nbsp; · &nbsp; The Power to Think™</span><a href="privacy.html">Privacy</a></div></footer>
+</body></html>
